@@ -15,7 +15,26 @@
   "engines": {
     "node": ">=22.9"
   },
-  "keywords": ["nodejs", "fastify", "typescript", "rest-api", "dio", "formula-1"],
+  "keywords": [
+    "nodejs",
+    "fastify",
+    "typescript",
+    "rest-api",
+    "dio",
+    "formula-1"
+  ],
   "author": "raabesmps",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger-ui": "^6.1.5",
+    "fastify": "^5.12.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
 }
