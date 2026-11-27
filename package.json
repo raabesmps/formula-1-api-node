@@ -1,6 +1,6 @@
 {
   "name": "formula-1-api-node",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "API de Fórmula 1 com Node.js, Fastify e TypeScript: desafio de projeto da DIO.",
   "type": "module",
   "main": "dist/server.js",
